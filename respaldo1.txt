@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ventas de Ferretería</title>
+  <link rel="icon" type="image/png" href="favicon2.png">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <div class="contenedor">
+    <!-- Barra superior -->
+    <header class="barra-superior">
+      <div class="vendedor">Vendedor: Maribel Muñoz</div>
+      <a href="https://wa.me/56965090568" class="boton-wsp" target="_blank">
+         <img src="whatsap.png" alt="WhatsApp" class="icono-wsp">
+      </a>
+    </header>
+    <!-- Título principal -->
+    <section class="titulo-principal">
+      <h1>Ventas de Ferretería</h1>
+    </section>
+    <!-- Catálogo -->
+    <section class="catalogo">
+      <div class="catalogo-header">
+        <h2>Catálogo</h2>
+        <a href="Catalogo/CATÁLOGO CONSTRUCCIÓN 18-02-2026.pdf" target="_blank" class="catalogo-pdf">
+          Ver catálogo completo en PDF
+        </a>
+      </div>
+      <!-- Pestañas -->
+      <div class="tabs">
+        <input type="radio" name="tab" id="tab-revestimiento-interior" checked>
+        <label for="tab-revestimiento-interior">Revestimiento interior</label>
+        <input type="radio" name="tab" id="tab-perfiles-de-interior">
+        <label for="tab-perfiles-de-interior">Perfiles de interior</label>
+        <input type="radio" name="tab" id="tab-revestimiento-exterior">
+        <label for="tab-revestimiento-exterior">Revestimiento exterior</label>
+        <input type="radio" name="tab" id="tab-perfiles-de-exterior">
+        <label for="tab-perfiles-de-exterior">Perfiles de exterior</label>
+        <input type="radio" name="tab" id="tab-formalita">
+        <label for="tab-formalita">Formalita</label>
+        <input type="radio" name="tab" id="tab-perfiles-de-formalita">
+        <label for="tab-perfiles-de-formalita">Perfiles de formalita</label>
+        <input type="radio" name="tab" id="tab-piso-vinilico">
+        <label for="tab-piso-vinilico">Piso vinílico</label>
+        <input type="radio" name="tab" id="tab-piso-de-terraza">
+        <label for="tab-piso-de-terraza">Piso de terraza</label>
+        <input type="radio" name="tab" id="tab-puertas-de-interior">
+        <label for="tab-puertas-de-interior">Puertas de interior</label>
+        <!-- Contenido -->
+        <div class="tab-content" id="revestimiento-interior">
+          <img src="catal_temp/img_temp/001-R1BR-Blanco-brillante.png">
+          <img src="catal_temp/img_temp/002-R1A-Blanco-tres-tablas.png">
+          <img src="catal_temp/img_temp/003-R1C-Blanco-franja-plateada.png">
+          <img src="catal_temp/img_temp/004-R3-Crema-marmoleado-curvo.png">
+          <img src="catal_temp/img_temp/005-R3A-Madera-blanco.png">
+          <img src="catal_temp/img_temp/006-R4-Gris-plateado.png">
+          <img src="catal_temp/img_temp/007-R4A-Proximamente.png">
+          <img src="catal_temp/img_temp/008-R5-Multicolor.png">
+          <img src="catal_temp/img_temp/009-R6-Blanco-dorado.png">
+          <img src="catal_temp/img_temp/010-R8-Crema.png">
+          <img src="catal_temp/img_temp/011-R8A-Crema-con-textura-de-vetas-sutiles.png">
+          <img src="catal_temp/img_temp/012-R11-Verde.png">
+          <img src="catal_temp/img_temp/013-R12-Piedra anaranjada.png">
+          <img src="catal_temp/img_temp/014-R13-Plomo-ondas.png">
+          <img src="catal_temp/img_temp/015-R14-Roca.png">
+          <img src="catal_temp/img_temp/016-R52-Blanco-azul.png">
+          <img src="catal_temp/img_temp/017-R54-Blanco-rosado.png">
+          <img src="catal_temp/img_temp/018-R2-Madera-claro.png">
+          <img src="catal_temp/img_temp/019-R7-Madera-oscuro.png">
+          <img src="catal_temp/img_temp/020-R7A-Madera-oscuro-tres-tablas.png">
+          <img src="catal_temp/img_temp/021-R9-Madera-oscuro-4-tablas-curvo.png">
+          <img src="catal_temp/img_temp/022-R9A-Madera-oscuro-4-tablas-brillante.png">
+          <img src="catal_temp/img_temp/023-R10-Madera-medio.png">
+          <img src="catal_temp/img_temp/024-R10A-Madera-medio-2.png">
+          <img src="catal_temp/img_temp/025-R10A-NEW-Proximamente.png">
+          <img src="catal_temp/img_temp/026-R20A-Proximamente.png">
+          <img src="catal_temp/img_temp/027-A1-Blanco-vetas-sutiles.png">
+          <img src="catal_temp/img_temp/028-A2-Madera-mosaico.png">
+          <img src="catal_temp/img_temp/029-A10-Madera-medio.png">
+          <img src="catal_temp/img_temp/030-A15-Roca.png">
+          <img src="catal_temp/img_temp/031-A16-Roca-grande.png">
+          <img src="catal_temp/img_temp/032-A20-Ondas-de-plata.png">
+          <img src="catal_temp/img_temp/033-H1A-Blanco-lineas-grises.png">
+          <img src="catal_temp/img_temp/034-H1B-Blanco-lineas-brillantes.png">
+          <img src="catal_temp/img_temp/035-H4A-Negro.png">
+          <img src="catal_temp/img_temp/036-H7A-Madera-rojizo.png">
+          <img src="catal_temp/img_temp/037-H10A-Madera-medio.png">
+          <img src="catal_temp/img_temp/038-CLIPS-Para-la-instalacion-de-Serie-H.png">
+          <img src="catal_temp/img_temp/039-K4A-2-tablas-mixtas-gris-fondo-negro.png">
+          <img src="catal_temp/img_temp/040-K4B-3-tablas-gris-fondo-negro.png">
+          <img src="catal_temp/img_temp/041-K7A-2-tablas-mixtas-madera-fondo-negro.png">
+        </div>
+        <div class="tab-content" id="perfiles-de-interior">
+          <img src="catal_temp/img_temp/042-J1-Esquinero_90_.png">
+          <img src="catal_temp/img_temp/043-J2-Esquinero_270_.png">
+          <img src="catal_temp/img_temp/044-J3-Jota.png">
+          <img src="catal_temp/img_temp/045-J4-Union.png">
+          <img src="catal_temp/img_temp/046-J5-Pared-cielo.png">          
+        </div>
+        <div class="tab-content" id="revestimiento-exterior">
+          <a class="link-pruebas" href="/categ_temp/pruebas-de-transferencia-termica.html">
+          Videos de Pruebas de Transferencia Térmica</a>
+          <br>
+          <br>
+          <img src="catal_temp/img_temp/047-E-501-B-Blanco-1-tabla.png">
+          <img src="catal_temp/img_temp/048-E-503-B-Blanco-3-tablas-corrugado.png">
+          <img src="catal_temp/img_temp/049-E-503-B-liso-Blanco-3-tablas-liso.png">
+          <img src="catal_temp/img_temp/050-E-503-G-Dark-Gris-oscuro-3-tablas.png">
+          <img src="catal_temp/img_temp/051-E-501-G-Gris-1-tabla.png">
+          <img src="catal_temp/img_temp/052-E-503-G-Gris-3-tablas.png">
+          <img src="catal_temp/img_temp/053-E-504-G-Gris-4-tablas.png">
+          <img src="catal_temp/img_temp/054-E-507-G-Gris-7-tablas.png">
+          <img src="catal_temp/img_temp/055-E-503-N-Negro-3-tablas.png">
+          <img src="Catalogo/Img/056-E-504-N-Negro-4-tablas.png">
+          <img src="Catalogo/Img/057-E-507-N-Negro-7-tablas.png">
+          <img src="Catalogo/Img/058-E-M1-Madera-ladrillo.png">
+          <img src="Catalogo/Img/059-E-M2-Madera-medio-2-tablas.png">
+          <img src="Catalogo/Img/060-E-M2-C-Madera-2-tablas.png">
+          <img src="Catalogo/Img/061-E-M2-E-Madera-2-tablas.png">
+          <img src="Catalogo/Img/062-E-M3-Madera-3-tablas.png">
+          <img src="Catalogo/Img/063-E-M3-A-Madera-3-tablas.png">
+          <img src="Catalogo/Img/064-E-M3-B-Madera-3-tablas.png">
+          <img src="Catalogo/Img/065-E-M3-C-Madera-3-tablas.png">
+          <img src="Catalogo/Img/066-E-M3-D-Madera-3-tablas.png">
+          <img src="Catalogo/Img/067-E-M4-B-Madera-4-tablas.png">
+          <img src="Catalogo/Img/068-E-M7-Madera-7-tablas.png">
+          <img src="Catalogo/Img/069-E-601-Marmol-negro.png">
+          <img src="Catalogo/Img/070-E-P1-Piedra-blanca.png">
+          <img src="Catalogo/Img/071-E-L1-OLD-Ladrillo-blanco.png">
+          <img src="Catalogo/Img/072-E-L1-NEW-Ladrillo-blanco-texturizado.png">
+          <img src="Catalogo/Img/073-E-L2-Ladrillo-moka.png">
+          <img src="Catalogo/Img/074-E-L3-Ladrillo-rojizo.png">
+          <img src="Catalogo/Img/075-E-L4-Ladrillo-corrugado-gris.png">
+          <img src="Catalogo/Img/076-E-L4-New-Ladrillo-texturado-gris-oscuro.png">
+          <img src="Catalogo/Img/077-E-L5-Ladrillo-texturado-gris.png">
+          <img src="Catalogo/Img/078-E-401-Roca-1.png">
+          <img src="Catalogo/Img/079-E-402-Roca-2.png">
+          <img src="Catalogo/Img/080-E-403-Roca-3.png">
+          <img src="Catalogo/Img/081-E-404-Roca-4.png">          
+        </div>
+        <div class="tab-content" id="perfiles-de-exterior">
+          <img class="img-perfiles-exteriores" src="Catalogo/Perfiles-exteriores.png" alt="PerfilesExteriores">
+          <br>
+          <img src="Catalogo/Img/082-PE-1-Esquinero-90-.png">
+          <img src="Catalogo/Img/083-PE-2-Esquinero-270-.png">
+          <img src="Catalogo/Img/084-PE-E-Jota-2-piezas.png">
+          <img src="Catalogo/Img/085-PE-3A-Jota-1-pieza.png">
+          <img src="Catalogo/Img/086-PE-4-Union.png">
+          <img src="Catalogo/Img/087-PE-5-Puerta-Ventana.png">
+          <img src="Catalogo/Img/088-PE-6-Inicio.png">
+        </div>
+        <div class="tab-content" id="formalita">
+          <img src="Catalogo/Img/089-F1A-Br.png">
+          <img src="Catalogo/Img/090-F1A-Op.png">
+          <img src="Catalogo/Img/091-F1B.png">
+          <img src="Catalogo/Img/092-F1C_Texturado.png">
+          <img src="Catalogo/Img/093-F3A.png">
+          <img src="Catalogo/Img/094-F3G.png">
+          <img src="Catalogo/Img/095-F3H.png">
+          <img src="Catalogo/Img/096-F4A.png">
+          <img src="Catalogo/Img/097-F4B.png">
+          <img src="Catalogo/Img/098-F4C.png">
+          <img src="Catalogo/Img/099-F4F.png">
+          <img src="Catalogo/Img/100-F6B-Gold.png">
+          <img src="Catalogo/Img/101-F6C-Gold.png">
+          <img src="Catalogo/Img/102-F6D-Gold.png">
+          <img src="Catalogo/Img/103-F8C.png">
+          <img src="Catalogo/Img/104-F8F.png">
+          <img src="Catalogo/Img/105-F8H.png">
+          <img src="Catalogo/Img/106-F11A.png">
+          <img src="Catalogo/Img/107-F12B.png"> 
+          <img src="Catalogo/Img/108-F13A.png">
+          <img src="Catalogo/Img/109-F14A.png">
+          <img src="Catalogo/Img/110-F15A.png">
+          <img src="Catalogo/Img/111-F16F.png">
+          <img src="Catalogo/Img/112-F16H.png">
+          <img src="Catalogo/Img/113-F18A.png">
+          <img src="Catalogo/Img/114-F20A.png">
+          <img src="Catalogo/Img/115-F20B.png">
+          <img src="Catalogo/Img/116-F20C.png">
+          <img src="Catalogo/Img/117-F20F.png">
+          <img src="Catalogo/Img/118-F20G.png">
+        </div>
+        <div class="tab-content" id="perfiles-de-formalita">
+          <img src="Catalogo/Img/119-PUV-1-Esquinero-90_.png">
+          <img src="Catalogo/Img/120-PUV-2-Esquinero-270_.png">
+          <img src="Catalogo/Img/121-PUV-3-Jota.png">
+          <img src="Catalogo/Img/122-PUV-4-Union.png">
+          <img src="Catalogo/Img/123-PUV-7-Esquina.png">
+        </div>
+        <div class="tab-content" id="piso-vinilico">
+          <img src="Catalogo/Img/124-Z-102-A-Madera-claro.png">
+          <img src="Catalogo/Img/125-Z107B-Madera-oscura.png">
+          <img src="Catalogo/Img/126-Z107C-Madera-oscura.png">
+          <img src="Catalogo/Img/127-Z110B-Madera-medio.png">
+          <img src="Catalogo/Img/128-Z110C-Madera-medio.png">
+          <img src="Catalogo/Img/129-Z104A-Gris.png">
+          <img src="Catalogo/Img/130-Z104B-Gris-claro.png">
+          <img src="Catalogo/Img/131-Z104C-Gris.png">
+        </div>
+        <div class="tab-content" id="piso-de-terraza">
+          <img src="Catalogo/Img/132-TC-2A-Madera-claro.png">
+          <img src="Catalogo/Img/133-TC-4A-Madera-chocolate-claro.png">
+          <img src="Catalogo/Img/134-TC-4B-Madera-gris-oscuro.png">
+          <img src="Catalogo/Img/135-TC-7A-Madera-medio.png">
+          <img src="Catalogo/Img/136-TC-10A-Madera-rojizo.png">
+          <img src="Catalogo/Img/137-TR-7A-Madera-medio.png">
+          <img src="Catalogo/Img/138-TCA-7A-Con-aleta-acanalado-marron.png">
+        </div>
+        <div class="tab-content" id="puertas-de-interior">
+          <img src="Catalogo/Img/139-Puerta-Blanca.png">
+          <img src="Catalogo/Img/140-Puerta-Madera.png">
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
