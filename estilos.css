@@ -118,15 +118,6 @@ body {
   font-weight: bold;
 }
 
-/* Contenido */
-.tab-content {
-  display: none;
-  width: 100%;
-  border: 2px solid black;
-  padding: 15px;
-  margin-top: -2px;
-}
-
 /* Mostrar contenido según pestaña */
 #tab-revestimiento-interior:checked ~ #revestimiento-interior,
 #tab-perfiles-de-interior:checked ~ #perfiles-de-interior,
@@ -140,6 +131,7 @@ body {
   display: block;
 }
 
+/* Contenido */
 .tab-content {
   display: none;
   width: 100%;
